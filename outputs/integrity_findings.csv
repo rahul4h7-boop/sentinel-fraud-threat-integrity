@@ -1,0 +1,12 @@
+txn_id,issue,detail
+T0000697,modified,content does not match signature
+T0002883,modified,content does not match signature
+T0009461,modified,content does not match signature
+T0010234,modified,content does not match signature
+T0015101,modified,content does not match signature
+T0019007,modified,content does not match signature
+T9999998,inserted,record not in signed ledger
+T0000030,duplicated,record id appears more than once
+T0005463,deleted,signed record is missing
+T0008465,deleted,signed record is missing
+T0016554,deleted,signed record is missing

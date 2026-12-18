@@ -1,0 +1,156 @@
+{
+  "fraud": {
+    "models": [
+      {
+        "model": "Gradient Boosting",
+        "pr_auc": 0.918884060221841,
+        "roc_auc": 0.9959905994491297,
+        "precision": 0.8210526315789474,
+        "recall": 0.8715083798882681,
+        "f1": 0.8455284552845528,
+        "alerts": 380,
+        "recall_at_1pct_budget": 0.8938547486033519,
+        "fraud_dollars_caught_pct": 0.896771648729023,
+        "net_savings": 40341.46000000001,
+        "threshold": 0.1887004196378266
+      },
+      {
+        "model": "Isolation Forest",
+        "pr_auc": 0.3447621234160415,
+        "roc_auc": 0.9524684875322339,
+        "precision": 0.17083692838654013,
+        "recall": 0.553072625698324,
+        "f1": 0.26104152933421226,
+        "alerts": 1159,
+        "recall_at_1pct_budget": 0.40502793296089384,
+        "fraud_dollars_caught_pct": 0.8276045815295203,
+        "net_savings": 33188.420000000006,
+        "threshold": 0.5669067826256616
+      },
+      {
+        "model": "Rules baseline",
+        "pr_auc": 0.2508253870851893,
+        "roc_auc": 0.6436442124379173,
+        "precision": 0.8512396694214877,
+        "recall": 0.2877094972067039,
+        "f1": 0.4300626304801671,
+        "alerts": 121,
+        "recall_at_1pct_budget": 0.32122905027932963,
+        "fraud_dollars_caught_pct": 0.23531608409661023,
+        "net_savings": 10479.310000000005,
+        "threshold": 0.5
+      }
+    ],
+    "best_params": {
+      "l2_regularization": 1.0,
+      "learning_rate": 0.1,
+      "max_leaf_nodes": 31
+    },
+    "split": {
+      "train_rows": 100580,
+      "test_rows": 43106,
+      "test_start": "2026-09-12 08:33:24.839840768",
+      "test_fraud": 358
+    },
+    "recall_by_type": [
+      {
+        "fraud_type": "account_takeover",
+        "sum": 89,
+        "count": 112,
+        "recall": 0.7946428571428571
+      },
+      {
+        "fraud_type": "card_testing",
+        "sum": 202,
+        "count": 215,
+        "recall": 0.9395348837209302
+      },
+      {
+        "fraud_type": "stolen_card",
+        "sum": 21,
+        "count": 31,
+        "recall": 0.6774193548387096
+      }
+    ]
+  },
+  "threats": {
+    "coverage": [
+      {
+        "attack_type": "brute_force",
+        "detected": 6,
+        "injected": 6,
+        "recall": 1.0
+      },
+      {
+        "attack_type": "exfiltration",
+        "detected": 5,
+        "injected": 5,
+        "recall": 1.0
+      },
+      {
+        "attack_type": "impossible_travel",
+        "detected": 8,
+        "injected": 8,
+        "recall": 1.0
+      },
+      {
+        "attack_type": "off_hours_privileged",
+        "detected": 4,
+        "injected": 4,
+        "recall": 1.0
+      },
+      {
+        "attack_type": "password_spray",
+        "detected": 3,
+        "injected": 3,
+        "recall": 1.0
+      }
+    ],
+    "precision": [
+      {
+        "rule": "brute_force",
+        "true_positives": 6,
+        "alerts": 6,
+        "precision": 1.0
+      },
+      {
+        "rule": "exfiltration",
+        "true_positives": 5,
+        "alerts": 7,
+        "precision": 0.7142857142857143
+      },
+      {
+        "rule": "impossible_travel",
+        "true_positives": 12,
+        "alerts": 12,
+        "precision": 1.0
+      },
+      {
+        "rule": "ml_anomaly",
+        "true_positives": 5,
+        "alerts": 23,
+        "precision": 0.21739130434782608
+      },
+      {
+        "rule": "off_hours_privileged",
+        "true_positives": 4,
+        "alerts": 4,
+        "precision": 1.0
+      },
+      {
+        "rule": "password_spray",
+        "true_positives": 3,
+        "alerts": 3,
+        "precision": 1.0
+      }
+    ],
+    "alerts": 55
+  },
+  "integrity": {
+    "records_signed": 20000,
+    "tamper_detection_rate": 1.0,
+    "false_findings": 0,
+    "benford_clean_mad": 0.0015987315473946218,
+    "benford_fabricated_mad": 0.031526271935488265
+  }
+}
